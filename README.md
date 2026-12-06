@@ -944,8 +944,8 @@ The project architecture covers:
 * [ ] 🚫 No `node_modules`
 * [ ] 🚫 No `.env`
 * [ ] 🚫 No `dist/`
-* [ ] 🚫 No `build/`
 * [ ] 🚫 No `.vscode/`
+* [ ] 🚫 No `build/`
 * [ ] 📄 `.env.example` included
 * [ ] 📚 Documentation completed
 
